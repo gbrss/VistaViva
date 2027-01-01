@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/gbrss/vistaviva/actions"><img src="https://github.com/gbrss/vistaviva/actions/workflows/build.yml/badge.svg" alt="Compilación"></a>
   <img src="https://img.shields.io/badge/Android%20%7C%20Android%20TV%20%7C%20Windows%20%7C%20Linux-7C5CFF" alt="Plataformas">
-  <img src="https://img.shields.io/badge/licencia-MIT-3CE0C8" alt="MIT">
+  <img src="https://img.shields.io/badge/licencia-GPL--3.0-3CE0C8" alt="GPL-3.0">
 </p>
 
 Reproductor de TV en vivo, películas y series, de código abierto.
@@ -46,4 +46,6 @@ VistaViva no incluye ni distribuye canales de terceros. Carga solo listas de pro
 
 ## Licencia
 
-MIT para el código de este repositorio. Las bibliotecas de video (libmpv, FFmpeg) conservan sus propias licencias.
+[GPL-3.0](LICENSE): puedes usar, modificar y compartir VistaViva. Si distribuyes una versión modificada, debes publicar su código bajo la misma licencia.
+
+Copyright © 2027 gbrss. Las bibliotecas de video (libmpv, FFmpeg) conservan sus propias licencias.
