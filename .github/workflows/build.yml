@@ -50,8 +50,11 @@ jobs:
       - run: flutter pub get
       - if: matrix.platform == 'android'
         run: flutter build apk --release
-      - if: matrix.platform != 'android'
-        run: flutter build ${{ matrix.platform }} --release
+      - if: matrix.platform == 'linux'
+        # flutter_secure_storage trae un json.hpp antiguo que el clang nuevo rechaza.
+        run: CXXFLAGS="-Wno-deprecated-literal-operator" flutter build linux --release
+      - if: matrix.platform == 'windows'
+        run: flutter build windows --release
       - uses: actions/upload-artifact@v4
         with:
           name: VistaViva-${{ matrix.platform }}

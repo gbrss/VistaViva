@@ -37,7 +37,7 @@ En [Actions](https://github.com/gbrss/vistaviva/actions), abre la última compil
 flutter create --platforms=android,windows,linux --org cl.kadmiel --project-name vistaviva .
 git checkout -- .
 python3 tool/prepare_platforms.py   # solo para Android
-flutter run
+flutter run   # en Linux: CXXFLAGS="-Wno-deprecated-literal-operator" flutter run
 ```
 
 ## ⚖️ Uso responsable
