@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="VistaViva">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop stop-color="#7C5CFF"/><stop offset="1" stop-color="#FF6B8B"/></linearGradient>
+    <radialGradient id="a"><stop stop-color="#3CE0C8" stop-opacity=".45"/><stop offset="1" stop-color="#3CE0C8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="#090B16"/>
+  <circle cx="180" cy="80" r="260" fill="url(#a)"><animate attributeName="cx" values="180;1000;180" dur="16s" repeatCount="indefinite"/></circle>
+  <text x="600" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="110" font-weight="900" fill="url(#g)">VistaViva</text>
+  <text x="600" y="256" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#C9CCE8">Tu TV, tus listas, en todas tus pantallas</text>
+</svg>
