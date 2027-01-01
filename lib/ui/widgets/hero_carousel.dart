@@ -41,6 +41,7 @@ class _HeroCarouselState extends State<HeroCarousel> {
       height: MediaQuery.sizeOf(context).height * 0.34,
       child: FocusCard(
         autofocus: true,
+        zoom: 1.01,
         onTap: () => widget.onOpen(item),
         child: AnimatedSwitcher(
           duration: const Duration(milliseconds: 900),

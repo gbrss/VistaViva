@@ -29,13 +29,15 @@ Reproductor de TV en vivo, películas y series, de código abierto.
 
 ## 📦 Descargar
 
-Desde [la última versión](https://github.com/gbrss/VistaViva/releases/latest):
+<p align="center">
+  <a href="https://github.com/gbrss/VistaViva/releases/latest/download/VistaViva-Android.apk"><img src="docs/btn-android.svg" alt="Descargar para Android" width="220"></a>
+  <a href="https://github.com/gbrss/VistaViva/releases/latest/download/VistaViva-Windows.zip"><img src="docs/btn-windows.svg" alt="Descargar para Windows" width="220"></a>
+  <a href="https://github.com/gbrss/VistaViva/releases/latest/download/VistaViva-Linux.tar.gz"><img src="docs/btn-linux.svg" alt="Descargar para Linux" width="220"></a>
+</p>
 
-| Plataforma | Archivo |
-|---|---|
-| Android y Android TV | `VistaViva-Android.apk` |
-| Windows | `VistaViva-Windows.zip` |
-| Linux | `VistaViva-Linux.tar.gz` (necesita `libmpv` y `libsecret`) |
+Android incluye Android TV. En Linux se necesita `libmpv` y `libsecret`.
+
+<p align="center"><img src="docs/captura.png" alt="Portada de VistaViva" width="100%"></p>
 
 ## 🛠️ Compilar
 

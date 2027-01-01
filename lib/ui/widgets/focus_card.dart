@@ -10,12 +10,16 @@ class FocusCard extends StatefulWidget {
     required this.onTap,
     this.onLongPress,
     this.autofocus = false,
+    this.zoom = 1.06,
   });
 
   final Widget child;
   final VoidCallback onTap;
   final VoidCallback? onLongPress;
   final bool autofocus;
+
+  /// Cuánto crece al tener el foco.
+  final double zoom;
 
   @override
   State<FocusCard> createState() => _FocusCardState();
@@ -29,7 +33,7 @@ class _FocusCardState extends State<FocusCard> {
   Widget build(BuildContext context) {
     final active = _focused || _hovered;
     return AnimatedScale(
-      scale: active ? 1.06 : 1,
+      scale: active ? widget.zoom : 1,
       duration: const Duration(milliseconds: 180),
       curve: Curves.easeOutBack,
       child: AnimatedContainer(
