@@ -104,3 +104,14 @@ jobs:
           gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "VistaViva $TAG" --target "$GITHUB_SHA" \
             --notes "Primera versión de prueba: listas M3U y Xtream, portada y navegación con control remoto."
           gh release upload "$TAG" dist/* --clobber
+
+      - uses: actions/download-artifact@v4
+        with: { name: captura, path: docs }
+      - name: Guardar la captura en el repositorio
+        run: |
+          git add docs/captura.png
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Captura actualizada [skip ci]"
+          git pull --rebase && git push
