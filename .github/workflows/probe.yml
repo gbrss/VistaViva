@@ -1,0 +1,22 @@
+name: probe
+on:
+  push:
+    branches: [probe]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in \
+            https://download.blender.org/peach/bigbuckbunny_movies/big_buck_bunny_720p_h264.mov \
+            https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4 \
+            https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4 \
+            https://download.blender.org/demo/movies/Sintel.2010.720p.mkv \
+            https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4 \
+            https://archive.org/download/Sintel/sintel-2048-stereo_512kb.mp4 \
+            https://archive.org/download/ElephantsDream/ed_1024_512kb.mp4 \
+            https://media.w3.org/2010/05/sintel/trailer.mp4 ; do
+            echo "$(curl -sIL -o /dev/null -w '%{http_code}' --max-time 30 $u) $u"
+          done
