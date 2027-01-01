@@ -29,14 +29,20 @@ Reproductor de TV en vivo, películas y series, de código abierto.
 
 ## 📦 Descargar
 
-En [Actions](https://github.com/gbrss/vistaviva/actions), abre la última compilación correcta y baja el archivo de tu plataforma. En Linux se necesita `libmpv` y `libsecret`.
+Desde [la última versión](https://github.com/gbrss/VistaViva/releases/latest):
+
+| Plataforma | Archivo |
+|---|---|
+| Android y Android TV | `VistaViva-Android.apk` |
+| Windows | `VistaViva-Windows.zip` |
+| Linux | `VistaViva-Linux.tar.gz` (necesita `libmpv` y `libsecret`) |
 
 ## 🛠️ Compilar
 
 ```bash
 flutter create --platforms=android,windows,linux --org cl.kadmiel --project-name vistaviva .
 git checkout -- .
-python3 tool/prepare_platforms.py   # solo para Android
+python3 tool/prepare_platforms.py   # íconos y Android TV
 flutter run   # en Linux: CXXFLAGS="-Wno-deprecated-literal-operator" flutter run
 ```
 

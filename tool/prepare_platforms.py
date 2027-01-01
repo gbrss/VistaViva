@@ -1,5 +1,16 @@
-"""Ajusta el proyecto Android que genera `flutter create`."""
+"""Ajusta los proyectos que genera `flutter create`: íconos y manifiesto Android."""
+import shutil
 from pathlib import Path
+
+if Path("windows/runner/resources").is_dir():
+    shutil.copy("assets/icons/app.ico", "windows/runner/resources/app_icon.ico")
+
+if not Path("android").is_dir():
+    raise SystemExit(0)
+
+for density, size in (("mdpi", 48), ("hdpi", 72), ("xhdpi", 96), ("xxhdpi", 144), ("xxxhdpi", 192)):
+    shutil.copy(f"assets/icons/icon-{size}.png",
+                f"android/app/src/main/res/mipmap-{density}/ic_launcher.png")
 
 manifest = Path("android/app/src/main/AndroidManifest.xml")
 text = manifest.read_text(encoding="utf-8")
